@@ -1,0 +1,61 @@
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 2px solid #f58220;
+  padding: 10px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #f58220;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-btn {
+  margin-left: 10px;
+  padding: 8px 14px;
+  border: 1px solid #f58220;
+  border-radius: 8px;
+  color: #f58220;
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #f58220;
+  color: white;
+}
+
+.nav-btn.logout {
+  background: #f58220;
+  color: white;
+}
+
+.nav-btn.logout:hover {
+  background: #e47112;
+}
+
+.nav-btn.camaras {
+  background-color: #2563eb;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-weight: 600;
+}
+
+.nav-btn.camaras:hover {
+  background-color: #1e3a8a;
+}

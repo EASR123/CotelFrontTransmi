@@ -1,0 +1,134 @@
+/* 🧭 Barra de navegación principal */
+.navbar {
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  border-bottom: 3px solid var(--primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+}
+
+.logo::before {
+  content: "📺 ";
+  margin-right: 6px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-btn {
+  margin-left: 12px;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  transition: var(--transition);
+}
+
+.nav-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.nav-btn.logout {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+}
+
+.nav-btn.logout:hover {
+  background: #e46d0a;
+}
+.profile-container,
+.password-container,
+.channels-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile-container h2,
+.password-container h2,
+.channels-container h2 {
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+.profile-container input,
+.password-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.profile-container button,
+.password-container button {
+  width: 100%;
+  padding: 10px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.channel-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.channel-card {
+  background: #fff;
+  border: 2px solid var(--primary);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.channel-card:hover {
+  background: var(--primary);
+  color: white;
+}
+.msg {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.msg:has(> .error) {
+  color: #fff;
+  background: #e74c3c;
+}
+
+.msg:has(> .success) {
+  color: #fff;
+  background: #2ecc71;
+}

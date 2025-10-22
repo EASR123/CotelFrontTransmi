@@ -1,0 +1,189 @@
+/* ==============================
+   📺 LAYOUT PRINCIPAL DE CANALES
+============================== */
+.channels-layout {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffffff, #fdf8f5);
+  color: #1f2937;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==============================
+   🟧 SIDEBAR (panel lateral)
+============================== */
+.sidebar {
+  width: 320px;
+  background: #f58220; /* naranja corporativo */
+  color: #fff;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-align: center;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 8px;
+}
+
+/* ==============================
+   🔍 BUSCADOR Y FILTROS
+============================== */
+.filter-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  outline: none;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.search-input:focus {
+  border-color: #f58220;
+  box-shadow: 0 0 3px rgba(245, 130, 32, 0.4);
+}
+
+.filter-select {
+  border-radius: 8px;
+  padding: 8px 10px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  color: #333;
+  background: #fff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+/* ==============================
+   📂 BLOQUES DE CATEGORÍAS
+============================== */
+.category-block {
+  margin-bottom: 18px;
+}
+
+.category-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+}
+
+/* ==============================
+   📺 ITEMS DE CANALES
+============================== */
+.channel-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  margin-bottom: 6px;
+  transition: all 0.25s ease;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.channel-item:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateX(3px);
+}
+
+.channel-item.active {
+  background: #fff;
+  color: #f58220;
+  font-weight: 600;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.channel-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: #fff;
+  object-fit: cover;
+}
+
+/* ==============================
+   🎬 CONTENIDO PRINCIPAL (VIDEO)
+============================== */
+.video-main {
+  flex: 1;
+  padding: 25px 40px;
+  background: #ffffff;
+  border-left: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.video-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f58220;
+  margin-bottom: 15px;
+}
+
+/* ==============================
+   🔘 BOTONES GENERALES
+============================== */
+.btn {
+  background: #f58220;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+  background: #e26e12;
+  transform: translateY(-1px);
+}
+
+/* ==============================
+   ✨ SCROLL PERSONALIZADO
+============================== */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* ==============================
+   📱 RESPONSIVO
+============================== */
+@media (max-width: 768px) {
+  .channels-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-radius: 0 0 16px 16px;
+  }
+
+  .video-main {
+    padding: 20px;
+  }
+}

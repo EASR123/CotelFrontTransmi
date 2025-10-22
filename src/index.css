@@ -1,0 +1,37 @@
+/* 🎨 Estilos base globales */
+:root {
+  --primary: #f58220;
+  --secondary: #0d3b66;
+  --text-dark: #222;
+  --text-muted: #555;
+  --bg-light: #f9f9f9;
+  --radius: 10px;
+  --transition: all 0.3s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", "Roboto", sans-serif;
+}
+
+body {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button {
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+h1, h2, h3 {
+  color: var(--text-dark);
+}

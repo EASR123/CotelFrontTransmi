@@ -1,0 +1,79 @@
+.pagos-container {
+  max-width: 900px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.pagos-container h2 {
+  color: #f58220;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.pagos-form {
+  margin-bottom: 30px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.pagos-form input,
+.pagos-form select {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  transition: 0.3s;
+}
+
+.pagos-form input:focus,
+.pagos-form select:focus {
+  border-color: #f58220;
+  background: #fff;
+}
+
+.pagos-form button {
+  background: #f58220;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagos-form button:hover {
+  background: #db6d0d;
+}
+
+.pagos-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.pagos-table th,
+.pagos-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.pagos-table th {
+  background: #f58220;
+  color: white;
+  font-weight: 600;
+}
+
+.pagos-table tr:hover {
+  background: #fff6f0;
+}

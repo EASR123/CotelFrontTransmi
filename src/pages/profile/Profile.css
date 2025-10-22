@@ -1,0 +1,110 @@
+.profile-container {
+  max-width: 850px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.profile-container h2 {
+  color: #f58220;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.profile-form label {
+  font-weight: 600;
+  color: #333;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: all 0.2s ease;
+  background: #fafafa;
+}
+
+.profile-form input:focus {
+  border-color: #f58220;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(245, 130, 32, 0.3);
+}
+
+.profile-form.readonly input:disabled {
+  background: #f3f4f6;
+  color: #777;
+  cursor: not-allowed;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-edit,
+.btn-save,
+.btn-cancel,
+.btn-secondary {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  color: white;
+}
+
+.btn-edit {
+  background: #f58220;
+}
+.btn-edit:hover {
+  background: #db6e0e;
+}
+
+.btn-secondary {
+  background: #0ea5e9;
+}
+.btn-secondary:hover {
+  background: #0284c7;
+}
+
+.btn-save {
+  background: #22c55e;
+}
+.btn-save:hover {
+  background: #16a34a;
+}
+
+.btn-cancel {
+  background: #dc2626;
+}
+.btn-cancel:hover {
+  background: #b91c1c;
+}
+
+.msg {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+  color: #444;
+}

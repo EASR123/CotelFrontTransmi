@@ -1,0 +1,45 @@
+.player-page {
+  background: #fff;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+}
+
+.player-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f58220;
+  color: white;
+  padding: 15px 40px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.15);
+}
+
+.back-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.player-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 40px;
+}
+
+.player-video {
+  width: 90%;
+  max-width: 1200px;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.15);
+  background: #000;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
